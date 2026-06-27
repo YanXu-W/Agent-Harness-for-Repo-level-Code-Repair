@@ -1,0 +1,8 @@
+task_id: task_02_multi_file_feature
+description: "Add due_date support to TodoItem and update format_todo() to include due date when provided."
+repo_path: tasks/task_02_multi_file_feature/repo
+test_command: pytest -q
+expected_changed_files:
+  - todo_model.py
+  - todo_service.py
+max_steps: 25

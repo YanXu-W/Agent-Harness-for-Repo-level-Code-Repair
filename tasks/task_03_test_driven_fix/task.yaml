@@ -1,0 +1,7 @@
+task_id: task_03_test_driven_fix
+description: "Fix normalize_whitespace so it collapses arbitrary whitespace, including spaces, tabs, and newlines, into a single space."
+repo_path: tasks/task_03_test_driven_fix/repo
+test_command: pytest -q
+expected_changed_files:
+  - text_utils.py
+max_steps: 20

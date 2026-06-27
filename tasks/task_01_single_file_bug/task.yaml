@@ -1,0 +1,7 @@
+task_id: task_01_single_file_bug
+description: "Fix divide(a, b) so that it raises ValueError when b is zero."
+repo_path: tasks/task_01_single_file_bug/repo
+test_command: pytest -q
+expected_changed_files:
+  - calculator.py
+max_steps: 20
